@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+replica.db
+replica.db-shm
+replica.db-wal
+.env
+*.env.local
+.DS_Store
+*.tsbuildinfo
